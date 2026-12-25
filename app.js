@@ -212,7 +212,7 @@ function pin(ids){
  pinned=ids
  state.path=ids.length===1?ids[0]:""
  paint(ids)
- history.replaceState(null,"",encodeState())
+ syncAddress()
 }
 for(const type of ["mouseover","focusin","mouseout","focusout"]){
  document.addEventListener(type,event=>{
@@ -264,7 +264,7 @@ function filterRows(){
  for(const group of document.querySelectorAll(".source"))group.hidden=!group.querySelector(".leaf:not([hidden])")
  $("#reset").hidden=!(state.query||state.filter!=="All"||state.outcome||state.assessment||state.contrast)
  $("#count").textContent=n+(n===1?" result":" results")+" of "+evidence.length
- if(location.hash!==encodeState())history.replaceState(null,"",encodeState())
+ syncAddress()
 }
 document.addEventListener("input",filterRows)
 function render(){
@@ -279,7 +279,7 @@ function render(){
  pinned=state.path?[state.path]:[]
  updateChapter()
  drawEdges()
- if(location.hash!==encodeState()) history.replaceState(null,"",encodeState())
+ syncAddress()
 }
 const initial={...state}
 document.addEventListener("click",event=>{
@@ -354,7 +354,23 @@ document.addEventListener("click",event=>{
 function resetMap(){
  for(const key of ["node","site","endpoint","path"])state[key]=initial[key]
 }
-function encodeState(){return "#"+new URLSearchParams(state)}
+// Share only the active view. Other tabs keep their filters in memory.
+const viewFilters = [
+ [],
+ ["group", "field"],
+ ["node", "site", "endpoint", "path"],
+ [],
+ ["filter", "query", "contrast", "assessment", "outcome"]
+]
+function syncAddress(){
+ const params=new URLSearchParams()
+ for(const key of ["view", ...viewFilters[state.view]]){
+  if(state[key]!==initial[key])params.set(key,state[key])
+ }
+ const url=new URL(location.href)
+ url.hash=params.toString()
+ if(url.href!==location.href)history.replaceState(null,"",url.href)
+}
 const allowed={view:names.map((_,i)=>i),node:["all",...Object.keys(contrasts)],path:Object.keys(byId),site:["all","A","B","C"],endpoint:evidence.map(e=>e.outcome),...Object.fromEntries(["outcome","contrast","assessment"].map(k=>[k,evidence.map(e=>e[k])])),group:["ABC","AB","AC","BC"],field:["All","H","O","C","E","Differences"],filter:["All","A","B","C"]}
 for(const [k,v] of new URLSearchParams(location.hash.slice(1))){
  if(k==="query")state.query=v.slice(0,200)

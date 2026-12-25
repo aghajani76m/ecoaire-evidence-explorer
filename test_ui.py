@@ -16,6 +16,19 @@ with sync_playwright() as pw:
         page.locator(f'[data-key="{key}"][data-value="{value}"]').click()
     def fits():
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.url
+    base = page.url.split("#")[0]
+    assert page.url == base
+    choose("view",1)
+    choose("group","AB")
+    assert page.url == base+"#view=1&group=AB"
+    choose("view",2)
+    page.select_option("[data-map=site]","B")
+    assert page.url == base+"#view=2&site=B"
+    choose("view",0)
+    assert page.url == base
+    page.goto(base+"#view=0&group=ABC&field=All&node=all&site=all&query=")
+    page.reload()
+    assert page.url == base
     for width in [375,400,768,1024,1440,320]:
         page.set_viewport_size({"width":width,"height":920})
         for i in range(5):
