@@ -64,6 +64,6 @@ If a publisher blocks access, try the full texts for [study A](https://pmc.ncbi.
 
 ## Assistance and reuse
 
-OpenAI’s AI assistants supported the research, implementation and testing of EcoEvidence.
+ChatGPT and Codex, including UI/UX Pro Max, assisted in the development of EcoEvidence.
 
 No open-source license has been granted yet. Code and original artwork remain subject to their authors’ rights. Publications and the workbook retain their own terms. No full PDFs are bundled. fig1d.png is a crop of [Petruzzella et al. (2020), Fig. 1d](https://doi.org/10.1038/s41598-020-62660-1), © The Author(s) 2020, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The fits and points are unchanged. Other diagrams are schematic or use published counts. [Audit notes](AUDIT.md).
