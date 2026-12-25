@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="lake.svg">
+<title>EcoEvidence · Freshwater invasion explorer</title>
+<script>
+  // Apply the saved palette before first paint, even when opened from disk.
+  (() => {
+    const key = "ecoEvidence.theme"
+    const system = matchMedia("(prefers-color-scheme: dark)")
+    let choice = "system"
+    try {
+      const saved = localStorage.getItem(key)
+      if (saved === "dark" || saved === "light") choice = saved
+    } catch { /* Storage is optional in private windows and file URLs. */ }
+    function apply() {
+      document.documentElement.dataset.theme = choice === "system"
+        ? (system.matches ? "dark" : "light") : choice
+    }
+    apply()
+    system.addEventListener("change", apply)
+    document.addEventListener("DOMContentLoaded", () => {
+      const picker = document.getElementById("theme")
+      picker.value = choice
+      picker.addEventListener("change", () => {
+        choice = picker.value
+        apply()
+        try { localStorage.setItem(key, choice) } catch { /* Session only. */ }
+      })
+    })
+  })()
+</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to findings</a>
+<header><div class="wrap row"><strong class="brand"><svg width="35" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#11594e"/><path d="M5 19q6-4 13 0t13 0M7 24q5-4 11 0t11 0M18 18Q15 6 26 6Q26 15 18 18ZM16 16Q8 16 8 10Q15 9 16 16Z" fill="none" stroke="#fff" stroke-width="1.7"/></svg>EcoEvidence</strong><div class="tools">
+<label class="theme">Theme <select id="theme">
+<option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+</select></label>
+<button id="guide">Reading guide</button></div></div></header>
+<section class="hero"><div class="wrap"><small>Biotic resistance → Native species richness</small>
+<h1>Do more native species <br>slow an invasion?</h1>
+<p><a href="https://v2020.hi-knowledge.org/invasion-biology/charts/Chart_01.svg">Hi Knowledge</a>: “An ecosystem with high biodiversity is more resistant against non-native species than an ecosystem with lower biodiversity.”</p><button id="start">Explore the findings ↓</button>
+</div></section>
+<nav aria-label="Explorer"><div class="wrap" id="nav"></div></nav>
+<div class="wrap overview" id="overview"></div>
+<main id="content" class="wrap" tabindex="-1"><noscript>Enable JavaScript to explore the studies.</noscript></main>
+<details class="wrap"><summary>Hi Knowledge · Biotic resistance → Native species richness</summary>
+
+<p>We compare native species counts with attachment, growth or invasive species counts. Our mappings are not expert votes. Only Capers matches verified row 28 of Relevant papers (Freshwater, Questioned), a paper-level classification.</p><a href="https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx">Expert workbook ↗</a></details>
+<footer class="wrap row"><span>EcoAIRE &nbsp; / &nbsp; Scientific evidence explorer</span><a href="https://v2020.hi-knowledge.org/invasion-biology/charts/Chart_01.svg" target="_blank" rel="noopener">Hi Knowledge hypothesis ↗</a></footer>
+<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Close panel">Close ×</button></form><div id="panel"></div></dialog>
+</body></html>

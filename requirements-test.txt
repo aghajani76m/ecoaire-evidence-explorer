@@ -1,0 +1,2 @@
+# Optional browser tests only; the application needs no installed packages.
+playwright==1.51.0

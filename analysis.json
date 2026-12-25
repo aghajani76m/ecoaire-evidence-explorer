@@ -1,0 +1,1052 @@
+{
+  "question": "Does greater native plant richness limit invasion, or does the answer depend on what we count?",
+  "network": "https://v2020.hi-knowledge.org/invasion-biology/charts/Chart_01.svg",
+  "branch": "Biotic resistance → Native species richness",
+  "studies": {
+    "A": {
+      "citation": "Petruzzella et al. (2018)",
+      "doi": "10.3389/fpls.2018.00134",
+      "title": "Mechanisms of Invasion Resistance of Aquatic Plant Communities",
+      "hypothesis": "Do native plants inhibit Lagarosiphon major, and does suppression increase with richness?",
+      "operationalization": "0, 1, 2 or 4 native species. Two invader fragments per unit. Measure attachment, root formation and growth separately.",
+      "context": "Netherlands, greenhouse, 2016. Six blocks, 72 mesocosms, eight weeks after introduction.",
+      "interpretation": "The authors link suppression in richer mixtures to productive rooted species.",
+      "sources": {
+        "hypothesis": "p. 1 · Abstract, numbered hypotheses",
+        "methods": "p. 3 · Table 1 and experimental setup; p. 4 · Data Analyses",
+        "interpretation": "p. 5 · Results, overyielding; p. 7 · Figs. 3–4"
+      },
+      "limit": "No planted-only growth slope extracted. Short-term attachment is not persistence.",
+      "pdf": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2018.00134/pdf",
+      "prediction": "Higher richness predicts slower growth across 0, 1, 2 and 4 species.",
+      "design": "Greenhouse experiment",
+      "unit": "72 mesocosms · 12 treatments × 6 blocks",
+      "selection": "Four native species in rooted and non-rooted groups. Composition and productivity vary with richness.",
+      "key": [
+        "A06",
+        "A07"
+      ],
+      "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5811644/"
+    },
+    "B": {
+      "citation": "Petruzzella et al. (2020)",
+      "doi": "10.1038/s41598-020-62660-1",
+      "title": "Species identity and diversity effects on invasion resistance of tropical freshwater plant communities",
+      "hypothesis": "Does adding native species inhibit Hydrilla verticillata beyond the presence of vegetation?",
+      "operationalization": "0, 1, 2 or 3 native species. Two fragments per unit. Compare attachment and growth; fit growth models with and without bare sediment.",
+      "context": "Macaé, Brazil, covered outdoor experiment, 2017. Six randomized blocks, 48 mesocosms, 57 days after introduction.",
+      "interpretation": "The authors distinguish reduced growth from prevention of colonization and find no clear extra benefit of richness among planted units.",
+      "sources": {
+        "hypothesis": "p. 3 · Final paragraph before Results",
+        "methods": "p. 4 · Table 2; pp. 7–8 · Plant harvest and statistical analyses",
+        "interpretation": "p. 5 · Discussion, second hypothesis"
+      },
+      "limit": "The two richness models use overlapping observations. A change in significance does not test the difference between slopes.",
+      "pdf": "https://www.nature.com/articles/s41598-020-62660-1.pdf",
+      "prediction": "If richness adds protection beyond presence, growth should decline even among planted units.",
+      "design": "Randomized outdoor experiment",
+      "unit": "48 mesocosms · 8 treatments × 6 blocks",
+      "selection": "Three native species; 12 fragments per planted unit. Final biomass was measured, not randomized.",
+      "key": [
+        "B05",
+        "B09",
+        "B13"
+      ],
+      "alternate": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7101304/"
+    },
+    "C": {
+      "title": "Aquatic Plant Community Invasibility and Scale-Dependent Patterns in Native and Invasive Species Richness",
+      "citation": "Capers et al. (2007)",
+      "doi": "10.1890/06-1911.1",
+      "pdf": "https://portal.ct.gov/-/media/CAES/OAIS/Publications/Community-Structure/CapersEcologypdf.pdf",
+      "hypothesis": "How does the native–invasive richness relationship vary with spatial scale, and does native abundance matter?",
+      "prediction": "At a given scale, more native species should coincide with fewer invasive species.",
+      "operationalization": "Pearson correlations of native and invasive species counts. Within lakes, exclude plant-free plots and adjust for multiple tests. Abundance is a separate 1–5 rank, not richness.",
+      "design": "Observational lake survey",
+      "unit": "103 lakes · 60 with sampled invasives · 63 with survey detections · 8 counties",
+      "context": "Connecticut, USA · June–September 2004 and 2005. Submerged and floating-leaved plants; 2 m diameter plots along 80 m transects.",
+      "selection": "Nonrandom sample favoring larger lakes and public boat ramps. Habitat and dispersal can influence both counts.",
+      "interpretation": "Local associations vary. Whole-lake and county totals show no clear richness relationship.",
+      "limit": "Three lakes had invasives only in the wider survey. Co-occurrence does not establish suppression.",
+      "sources": {
+        "hypothesis": "p. 2 · Introduction, research questions",
+        "methods": "p. 2 · Methods, survey and transects; p. 3 · Analysis, first paragraph",
+        "interpretation": "pp. 3–4 · Native–invasive correlation across spatial scales; p. 5 · Fig. 2C–D"
+      },
+      "key": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ]
+    }
+  },
+  "contrasts": {
+    "presence": "Planted vs bare sediment",
+    "full": "Native richness including zero",
+    "planted": "Native richness among planted units only",
+    "productivity": "Native richness predicting native biomass",
+    "mass": "Native biomass vs final invader mass",
+    "field": "Native vs invasive richness by scale"
+  },
+  "pairs": [
+    {
+      "pair": "AB",
+      "ids": [
+        "A06",
+        "B09",
+        "B13",
+        "A01",
+        "B01",
+        "A07",
+        "B14"
+      ],
+      "question": "Does the apparent disagreement survive a matched comparison?",
+      "measurement": "Both use change in log dry mass per day. A includes 0/1/2/4 species and B includes 0/1/2/3. Both full gradients show declining growth.",
+      "meaning": "Restricting B to planted units asks about adding species, not introducing vegetation. A has no matching estimate in the extracted evidence.",
+      "context": "Different invaders, plant mixtures and growing conditions vary together. Attachment evidence differs, as does the richness–native biomass pattern.",
+      "conclusion": "The full-gradient results agree. Neither a climate effect nor a between-study difference in slopes has been demonstrated.",
+      "links": [
+        [
+          "A06",
+          "B09"
+        ],
+        [
+          "B09",
+          "B13"
+        ],
+        [
+          "A01",
+          "B01",
+          "A07",
+          "B14"
+        ],
+        [
+          "A06",
+          "B09"
+        ]
+      ]
+    },
+    {
+      "pair": "AC",
+      "question": "Does slower growth imply fewer invasive species?",
+      "measurement": "A measures dry-mass growth per day. C counts distinct species in a plot or lake.",
+      "meaning": "Performance of a single introduced species is not the number of invaders present.",
+      "context": "Controlled introductions versus nonrandom lakes with different histories of arrival.",
+      "conclusion": "The lake correlation cannot refute the experimental growth trend.",
+      "links": [
+        [
+          "A06",
+          "C04"
+        ],
+        [
+          "A06",
+          "C02"
+        ],
+        [
+          "A01",
+          "C04"
+        ],
+        [
+          "A06",
+          "C04"
+        ]
+      ],
+      "ids": [
+        "A06",
+        "C04",
+        "C02",
+        "A01"
+      ]
+    },
+    {
+      "pair": "BC",
+      "question": "Does excluding zero mean the same thing?",
+      "measurement": "B excludes bare treatments. C excludes plots with no plants from within-lake correlations.",
+      "meaning": "A plot containing only invaders can still qualify in C. B requires native vegetation.",
+      "context": "Randomized plant mixtures versus observed communities across Connecticut.",
+      "conclusion": "Neither analysis identifies a universal effect of adding native species.",
+      "links": [
+        [
+          "B09",
+          "B13",
+          "C01"
+        ],
+        [
+          "B13",
+          "C02"
+        ],
+        [
+          "B05",
+          "C04"
+        ],
+        [
+          "B13",
+          "C05"
+        ]
+      ],
+      "ids": [
+        "B09",
+        "B13",
+        "C01",
+        "C02",
+        "B05",
+        "C04",
+        "C05"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "study": "A",
+      "ids": [
+        "A01",
+        "A02"
+      ],
+      "supported": "The proportion with sediment attachment was lower in planted units (5/66, 7.6%) than in bare units (4/6, 66.7%).",
+      "control": "Sediment attachment was less frequent with vegetation.",
+      "unsupported": "Vegetation prevented long-term establishment.",
+      "reason": "Attachment after eight weeks is not population persistence. Root formation is a separate measurement.",
+      "error": "Time extrapolation",
+      "change": "prevented long-term establishment"
+    },
+    {
+      "study": "B",
+      "ids": [
+        "B05",
+        "B09",
+        "B13"
+      ],
+      "supported": "Relative growth declined across the gradient including bare sediment.",
+      "control": "The fitted growth trend was negative when zero species was included.",
+      "unsupported": "Adding species significantly reduced growth among planted units.",
+      "reason": "Removing the zero group changes the comparison. The planted-only test was inconclusive; that is not proof of no effect.",
+      "error": "Changing the reference group",
+      "change": "among planted units"
+    },
+    {
+      "study": "C",
+      "ids": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "supported": "Within 16 lakes, native and invasive richness were negatively correlated across plots.",
+      "control": "Sixteen lakes showed a negative association between the two species counts.",
+      "unsupported": "Adding native species caused a decline in invasive richness in those lakes.",
+      "reason": "No plants were assigned to plots. Shared habitat preferences and introduction histories can shape both counts.",
+      "error": "Correlation to causation",
+      "change": "caused a decline"
+    }
+  ],
+  "sensitivity": {
+    "study": "B",
+    "source": "Published models, not a recalculation",
+    "outcomes": [
+      {
+        "label": "Root mass",
+        "presence": "B02",
+        "full": "B06",
+        "planted": "B10"
+      },
+      {
+        "label": "Shoot mass",
+        "presence": "B03",
+        "full": "B07",
+        "planted": "B11"
+      },
+      {
+        "label": "Root:shoot",
+        "presence": "B04",
+        "full": "B08",
+        "planted": "B12"
+      },
+      {
+        "label": "Relative growth rate",
+        "presence": "B05",
+        "full": "B09",
+        "planted": "B13"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "A01",
+      "contrast": "presence",
+      "outcome": "Sediment attachment (binary)",
+      "reported_result": "Fisher OR=0.045; planted 5/66 vs bare 4/6",
+      "p_relation": "p=0.002",
+      "assessment": "supports",
+      "pdf_page": 5,
+      "locator": "Results, opening paragraph",
+      "study": "A",
+      "role": "establishment proxy",
+      "reference": "Planted vs bare sediment",
+      "unit": "proportion",
+      "stat": {
+        "name": "OR",
+        "value": 0.045,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.002
+      },
+      "effect": "Odds ratio 0.045",
+      "n": 72,
+      "direction": "lower",
+      "prediction": "Lower sediment attachment (binary) with plants versus bare sediment.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis.",
+      "groups": {
+        "bare": [
+          4,
+          6
+        ],
+        "planted": [
+          5,
+          66
+        ]
+      }
+    },
+    {
+      "id": "A02",
+      "contrast": "full",
+      "outcome": "Root formation (binary)",
+      "reported_result": "logit slope=-0.866; chi2=9.25",
+      "p_relation": "p=0.002",
+      "assessment": "supports",
+      "pdf_page": 6,
+      "locator": "Fig. 1A",
+      "study": "A",
+      "role": "establishment proxy",
+      "reference": "Native richness including zero",
+      "unit": "probability",
+      "stat": {
+        "name": "χ²",
+        "value": 9.25,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.002
+      },
+      "effect": "−0.866 log odds per species",
+      "n": 72,
+      "direction": "lower",
+      "prediction": "Lower root formation (binary) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "A03",
+      "contrast": "full",
+      "outcome": "ln root dry mass (g) | roots present",
+      "reported_result": "slope=-0.825; chi2=11.19",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 6,
+      "locator": "Fig. 1B",
+      "study": "A",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "g",
+      "stat": {
+        "name": "χ²",
+        "value": 11.19,
+        "df": null
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "−0.825 log dry-mass units per species",
+      "n": null,
+      "direction": "lower",
+      "prediction": "Lower ln root dry mass (g) | roots present with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "A04",
+      "contrast": "full",
+      "outcome": "Shoot dry mass (g)",
+      "reported_result": "slope=-0.131; F=14.81",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 6,
+      "locator": "Fig. 2A",
+      "study": "A",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "g",
+      "stat": {
+        "name": "F",
+        "value": 14.81,
+        "df": null
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "Slope -0.131 g per species",
+      "n": 72,
+      "direction": "lower",
+      "prediction": "Lower shoot dry mass (g) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "A05",
+      "contrast": "full",
+      "outcome": "ln root:shoot | roots present",
+      "reported_result": "slope=-0.697; chi2=8.87",
+      "p_relation": "p=0.002",
+      "assessment": "supports",
+      "pdf_page": 6,
+      "locator": "Fig. 2B",
+      "study": "A",
+      "role": "allocation proxy",
+      "reference": "Native richness including zero",
+      "unit": "ratio",
+      "stat": {
+        "name": "χ²",
+        "value": 8.87,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.002
+      },
+      "effect": "−0.697 log ratio units per species",
+      "n": null,
+      "direction": "lower",
+      "prediction": "Lower ln root:shoot | roots present with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "A06",
+      "contrast": "full",
+      "outcome": "Relative growth rate (per day)",
+      "reported_result": "slope=-0.001; F=11.75",
+      "p_relation": "p=0.001",
+      "assessment": "supports",
+      "pdf_page": 6,
+      "locator": "Fig. 2C",
+      "study": "A",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "day⁻¹",
+      "stat": {
+        "name": "F",
+        "value": 11.75,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.001
+      },
+      "effect": "Slope -0.001 day⁻¹ per species",
+      "n": 72,
+      "direction": "lower",
+      "prediction": "Lower relative growth rate (per day) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "A07",
+      "contrast": "productivity",
+      "outcome": "Native biomass (g)",
+      "reported_result": "slope=0.566; F=13.01; 4 species vs mean monoculture +29.2%",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 7,
+      "locator": "Fig. 3; p.5 Results",
+      "study": "A",
+      "role": "mechanism",
+      "reference": "Native richness predicting native biomass",
+      "unit": "g",
+      "stat": {
+        "name": "F",
+        "value": 13.01,
+        "df": null
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "Slope 0.566 g per species",
+      "n": null,
+      "direction": "higher",
+      "prediction": "Higher native biomass (g) with greater richness.",
+      "reason": "The reported increase matches this prediction at p < 0.05, not necessarily the broader hypothesis.",
+      "sampleNote": "Model n not stated separately. 72 units in the experiment; 66 planted."
+    },
+    {
+      "id": "B01",
+      "contrast": "presence",
+      "outcome": "Sediment attachment (binary)",
+      "reported_result": "Fisher OR=1.869; planted 38/42 vs bare 5/6",
+      "p_relation": "p=0.503",
+      "assessment": "neutral",
+      "pdf_page": 3,
+      "locator": "Results, first paragraph",
+      "study": "B",
+      "role": "establishment proxy",
+      "reference": "Planted vs bare sediment",
+      "unit": "proportion",
+      "stat": {
+        "name": "OR",
+        "value": 1.869,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.503
+      },
+      "effect": "Odds ratio 1.869",
+      "n": 48,
+      "direction": "higher",
+      "prediction": "Lower sediment attachment (binary) with plants versus bare sediment.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence.",
+      "groups": {
+        "bare": [
+          5,
+          6
+        ],
+        "planted": [
+          38,
+          42
+        ]
+      }
+    },
+    {
+      "id": "B02",
+      "contrast": "presence",
+      "outcome": "Root dry mass (g)",
+      "reported_result": "t(41)=-4.85; decrease 53.5%",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 1; p.3 Results",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Planted vs bare sediment",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -4.85,
+        "df": 41
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "53.5% decrease",
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower root dry mass (g) with plants versus bare sediment.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B03",
+      "contrast": "presence",
+      "outcome": "Shoot dry mass (g)",
+      "reported_result": "t(41)=-3.15; decrease 27.5%",
+      "p_relation": "p=0.003",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 1; p.3 Results",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Planted vs bare sediment",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -3.15,
+        "df": 41
+      },
+      "p": {
+        "op": "=",
+        "value": 0.003
+      },
+      "effect": "27.5% decrease",
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower shoot dry mass (g) with plants versus bare sediment.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B04",
+      "contrast": "presence",
+      "outcome": "Root:shoot ratio",
+      "reported_result": "t(41)=-3.63; decrease 42.7%",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 1; p.3 Results",
+      "study": "B",
+      "role": "allocation proxy",
+      "reference": "Planted vs bare sediment",
+      "unit": "ratio",
+      "stat": {
+        "name": "t",
+        "value": -3.63,
+        "df": 41
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "42.7% decrease",
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower root:shoot ratio with plants versus bare sediment.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B05",
+      "contrast": "presence",
+      "outcome": "Relative growth rate (per day)",
+      "reported_result": "t(41)=-3.34; decrease 18.9%",
+      "p_relation": "p=0.002",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 1; p.3 Results",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Planted vs bare sediment",
+      "unit": "day⁻¹",
+      "stat": {
+        "name": "t",
+        "value": -3.34,
+        "df": 41
+      },
+      "p": {
+        "op": "=",
+        "value": 0.002
+      },
+      "effect": "18.9% decrease",
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower relative growth rate (per day) with plants versus bare sediment.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B06",
+      "contrast": "full",
+      "outcome": "Root dry mass (g)",
+      "reported_result": "t(41)=-3.56",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 2; Fig. 1a solid",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -3.56,
+        "df": 41
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": null,
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower root dry mass (g) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B07",
+      "contrast": "full",
+      "outcome": "Shoot dry mass (g)",
+      "reported_result": "t(41)=-2.31",
+      "p_relation": "p=0.026",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 2; Fig. 1b solid",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -2.31,
+        "df": 41
+      },
+      "p": {
+        "op": "=",
+        "value": 0.026
+      },
+      "effect": null,
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower shoot dry mass (g) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B08",
+      "contrast": "full",
+      "outcome": "Root:shoot ratio",
+      "reported_result": "t(41)=-3.07",
+      "p_relation": "p=0.004",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 2; Fig. 1c solid",
+      "study": "B",
+      "role": "allocation proxy",
+      "reference": "Native richness including zero",
+      "unit": "ratio",
+      "stat": {
+        "name": "t",
+        "value": -3.07,
+        "df": 41
+      },
+      "p": {
+        "op": "=",
+        "value": 0.004
+      },
+      "effect": null,
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower root:shoot ratio with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B09",
+      "contrast": "full",
+      "outcome": "Relative growth rate (per day)",
+      "reported_result": "t(41)=-2.23",
+      "p_relation": "p=0.031",
+      "assessment": "supports",
+      "pdf_page": 2,
+      "locator": "Table 1 row 2; Fig. 1d solid",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness including zero",
+      "unit": "day⁻¹",
+      "stat": {
+        "name": "t",
+        "value": -2.23,
+        "df": 41
+      },
+      "p": {
+        "op": "=",
+        "value": 0.031
+      },
+      "effect": null,
+      "n": 48,
+      "direction": "lower",
+      "prediction": "Lower relative growth rate (per day) with increasing richness including zero.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis."
+    },
+    {
+      "id": "B10",
+      "contrast": "planted",
+      "outcome": "ln Root dry mass (g)",
+      "reported_result": "t(35)=-1.40",
+      "p_relation": "p=0.171",
+      "assessment": "neutral",
+      "pdf_page": 2,
+      "locator": "Table 1 row 3; Fig. 1a dashed",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness among planted units only",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -1.4,
+        "df": 35
+      },
+      "p": {
+        "op": "=",
+        "value": 0.171
+      },
+      "effect": null,
+      "n": 42,
+      "direction": "lower",
+      "prediction": "Lower ln root dry mass (g) with increasing richness among planted units.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence."
+    },
+    {
+      "id": "B11",
+      "contrast": "planted",
+      "outcome": "Shoot dry mass (g)",
+      "reported_result": "t(35)=-0.48",
+      "p_relation": "p=0.633",
+      "assessment": "neutral",
+      "pdf_page": 2,
+      "locator": "Table 1 row 3; Fig. 1b dashed",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness among planted units only",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -0.48,
+        "df": 35
+      },
+      "p": {
+        "op": "=",
+        "value": 0.633
+      },
+      "effect": null,
+      "n": 42,
+      "direction": "lower",
+      "prediction": "Lower shoot dry mass (g) with increasing richness among planted units.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence."
+    },
+    {
+      "id": "B12",
+      "contrast": "planted",
+      "outcome": "Root:shoot ratio",
+      "reported_result": "t(35)=-1.20",
+      "p_relation": "p=0.238",
+      "assessment": "neutral",
+      "pdf_page": 2,
+      "locator": "Table 1 row 3; Fig. 1c dashed",
+      "study": "B",
+      "role": "allocation proxy",
+      "reference": "Native richness among planted units only",
+      "unit": "ratio",
+      "stat": {
+        "name": "t",
+        "value": -1.2,
+        "df": 35
+      },
+      "p": {
+        "op": "=",
+        "value": 0.238
+      },
+      "effect": null,
+      "n": 42,
+      "direction": "lower",
+      "prediction": "Lower root:shoot ratio with increasing richness among planted units.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence."
+    },
+    {
+      "id": "B13",
+      "contrast": "planted",
+      "outcome": "Relative growth rate (per day)",
+      "reported_result": "t(35)=-0.22",
+      "p_relation": "p=0.825",
+      "assessment": "neutral",
+      "pdf_page": 2,
+      "locator": "Table 1 row 3; Fig. 1d dashed",
+      "study": "B",
+      "role": "direct growth",
+      "reference": "Native richness among planted units only",
+      "unit": "day⁻¹",
+      "stat": {
+        "name": "t",
+        "value": -0.22,
+        "df": 35
+      },
+      "p": {
+        "op": "=",
+        "value": 0.825
+      },
+      "effect": null,
+      "n": 42,
+      "direction": "lower",
+      "prediction": "Lower relative growth rate (per day) with increasing richness among planted units.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence."
+    },
+    {
+      "id": "B14",
+      "contrast": "productivity",
+      "outcome": "Native biomass (g)",
+      "reported_result": "t=0.44",
+      "p_relation": "p=0.6613",
+      "assessment": "neutral",
+      "pdf_page": 3,
+      "locator": "Results, diversity and biomass",
+      "study": "B",
+      "role": "mechanism",
+      "reference": "Native richness predicting native biomass",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": 0.44,
+        "df": null
+      },
+      "p": {
+        "op": "=",
+        "value": 0.6613
+      },
+      "effect": null,
+      "n": null,
+      "direction": "higher",
+      "prediction": "Higher native biomass (g) with greater richness.",
+      "reason": "The test did not distinguish the response from the null at 0.05. This is not equivalence.",
+      "sampleNote": "Model n not stated separately. 48 units in the experiment; 42 planted."
+    },
+    {
+      "id": "B15",
+      "contrast": "mass",
+      "outcome": "Final invader dry mass (g)",
+      "reported_result": "slope=-0.03; t=-4.38",
+      "p_relation": "p<0.001",
+      "assessment": "supports",
+      "pdf_page": 3,
+      "locator": "Fig. 2",
+      "study": "B",
+      "role": "biomass association",
+      "reference": "Higher measured native biomass",
+      "unit": "g",
+      "stat": {
+        "name": "t",
+        "value": -4.38,
+        "df": null
+      },
+      "p": {
+        "op": "<",
+        "value": 0.001
+      },
+      "effect": "Slope −0.03 g invader dry mass / g native biomass",
+      "n": null,
+      "direction": "lower",
+      "prediction": "Lower final invader dry mass (g) with greater native biomass.",
+      "reason": "The reported decrease matches this prediction at p < 0.05, not necessarily the broader hypothesis.",
+      "warning": "Results also print SE = 0.05 without specifying the coefficient; not assigned to the slope.",
+      "sampleNote": "Model n not stated separately. 48 units in the experiment; 42 planted."
+    },
+    {
+      "id": "C01",
+      "study": "C",
+      "contrast": "field",
+      "scale": "Plot",
+      "outcome": "Plot invasive species richness",
+      "reference": "Higher native species count",
+      "unit": "species",
+      "n": 60,
+      "count": 37,
+      "stat": {
+        "name": "Lake count",
+        "value": 37
+      },
+      "effect": null,
+      "p": null,
+      "p_relation": "Individual p-values not reported",
+      "reported_result": "37/60 lakes · No significant correlation after Bonferroni adjustment",
+      "pdf_page": 3,
+      "locator": "p. 3137 · Results, Native–invasive correlation; see also abstract; p. 3137 Analysis, first paragraph",
+      "assessment": "neutral",
+      "role": "richness association",
+      "direction": "not summarized",
+      "prediction": "Fewer invasive species at greater native richness (plot scale).",
+      "reason": "No clear association after adjustment in this subset. These are lake counts within one study."
+    },
+    {
+      "id": "C02",
+      "study": "C",
+      "contrast": "field",
+      "scale": "Plot",
+      "outcome": "Plot invasive species richness",
+      "reference": "Higher native species count",
+      "unit": "species",
+      "n": 60,
+      "count": 16,
+      "stat": {
+        "name": "Lake count",
+        "value": 16
+      },
+      "effect": "r from −0.90 to −0.19",
+      "p": null,
+      "p_relation": "Individual p-values not reported",
+      "reported_result": "16/60 lakes · r from −0.90 to −0.19 · significant after Bonferroni adjustment",
+      "pdf_page": 3,
+      "locator": "p. 3137 · Results, Native–invasive correlation; see also abstract; p. 3137 Analysis, first paragraph",
+      "assessment": "supports",
+      "role": "richness association",
+      "direction": "negative",
+      "prediction": "Fewer invasive species at greater native richness (plot scale).",
+      "reason": "Negative correlations align with the prediction in these lakes. These are lake counts within one study."
+    },
+    {
+      "id": "C03",
+      "study": "C",
+      "contrast": "field",
+      "scale": "Plot",
+      "outcome": "Plot invasive species richness",
+      "reference": "Higher native species count",
+      "unit": "species",
+      "n": 60,
+      "count": 7,
+      "stat": {
+        "name": "Lake count",
+        "value": 7
+      },
+      "effect": "r from 0.28 to 0.61",
+      "p": null,
+      "p_relation": "Individual p-values not reported",
+      "reported_result": "7/60 lakes · r from 0.28 to 0.61 · significant after Bonferroni adjustment",
+      "pdf_page": 3,
+      "locator": "p. 3137 · Results, Native–invasive correlation; see also abstract; p. 3137 Analysis, first paragraph",
+      "assessment": "contradicts",
+      "role": "richness association",
+      "direction": "positive",
+      "prediction": "Fewer invasive species at greater native richness (plot scale).",
+      "reason": "Positive correlations oppose the prediction in these lakes. These are lake counts within one study."
+    },
+    {
+      "id": "C04",
+      "study": "C",
+      "contrast": "field",
+      "scale": "Lake",
+      "outcome": "Lake invasive species richness",
+      "reference": "Higher native species count",
+      "unit": "species",
+      "n": 63,
+      "count": null,
+      "stat": {
+        "name": "Pearson r",
+        "value": 0.006
+      },
+      "effect": "r = 0.006",
+      "p": {
+        "op": "=",
+        "value": 0.96
+      },
+      "p_relation": "p=0.96",
+      "reported_result": "r = 0.006",
+      "pdf_page": 4,
+      "locator": "p. 3138 · Results; PDF p. 5, Fig. 2C (rounded to 0.01)",
+      "assessment": "neutral",
+      "role": "richness association",
+      "direction": "positive",
+      "prediction": "Fewer invasive species at greater native richness (lake scale).",
+      "reason": "The total-richness correlation was not significant; this does not establish absence of association."
+    },
+    {
+      "id": "C05",
+      "study": "C",
+      "contrast": "field",
+      "scale": "County",
+      "outcome": "County invasive species richness",
+      "reference": "Higher native species count",
+      "unit": "species",
+      "n": 8,
+      "count": null,
+      "stat": {
+        "name": "Pearson r",
+        "value": 0.51
+      },
+      "effect": "r = 0.51",
+      "p": {
+        "op": "=",
+        "value": 0.2
+      },
+      "p_relation": "p=0.2",
+      "reported_result": "r = 0.51",
+      "pdf_page": 4,
+      "locator": "p. 3138 · Results; PDF p. 5, Fig. 2D",
+      "assessment": "neutral",
+      "role": "richness association",
+      "direction": "positive",
+      "prediction": "Fewer invasive species at greater native richness (county scale).",
+      "reason": "The total-richness correlation was not significant; this does not establish absence of association."
+    }
+  ],
+  "excel": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Biotic_resistance.xlsx"
+}
